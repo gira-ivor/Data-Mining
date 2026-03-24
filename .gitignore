@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Generated article text files (re-created by write_articles_txt.py)
+articles/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Screenshots
+Screenshot*.png
+Screenshot*.jpg
+
+# Untitled folders / temp
+untitled folder/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
